@@ -8,7 +8,7 @@ A classification of mutations of a specific mutation type into categories. For e
 A distribution over mutation categories from a specific category type. For example Signature 1 from COSMIC (which maps to the `SBS_96` category type).
 
 #### Signature Group
-A set of signatures from a source. For example the `COSMIC` signature group consists of [30 signatures](https://cancer.sanger.ac.uk/cosmic/signatures). 
+A set of signatures from a source. For example the `COSMIC` signature group consists of [30 signatures](https://cancer.sanger.ac.uk/cosmic/signatures).  A signature group can consist of signatures spanning multiple category types.
 
 #### Cancer Type and Oncotree Code
 A cancer type is simply a name. Ideally this name maps to an `Oncotree Code` found in the [Oncotree tool](http://oncotree.mskcc.org/#/home?version=oncotree_2018_11_01).
