@@ -19,3 +19,9 @@ It contains the following columns:
 - `Path to Samples File`: The path to the sample-patient mapping file. Relative to the `obj` directory.
 - `Path to Genes File`: The path to the gene-alterations file. Relative to the `obj` directory.
 
+Example:
+
+| Project | Project Source | Project Name | Oncotree Code | Path to Extended SBS File | Path to Counts SBS_96 File | Path to Extended DBS File | Path to Counts DBS_78 File | Path to Extended INDEL File | Path to Counts INDEL_Alexandrov2018_83 File | Path to Clinical File | Path to Samples File | Path to Genes File |
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+| TCGA-BLCA_BLCA_mc3.v0.2.8 | TCGA | Bladder Urothelial Carcinoma | BLCA | `mutations/PanCanAtlas/processed/extended/extended.TCGA-BLCA_BLCA_mc3.v0.2.8.SBS.tsv` | `mutations/PanCanAtlas/processed/counts/counts.TCGA-BLCA_BLCA_mc3.v0.2.8.SBS-96.tsv` | `mutations/PanCanAtlas/processed/extended/extended.TCGA-BLCA_BLCA_mc3.v0.2.8.DBS.tsv` | `mutations/PanCanAtlas/processed/counts/counts.TCGA-BLCA_BLCA_mc3.v0.2.8.DBS-78.tsv` | `mutations/PanCanAtlas/processed/extended/extended.TCGA-BLCA_BLCA_mc3.v0.2.8.INDEL.tsv` | `mutations/PanCanAtlas/processed/counts/counts.TCGA-BLCA_BLCA_mc3.v0.2.8.INDEL-Alexandrov2018_83.tsv` | `clinical/PanCanAtlas/processed/clinical.TCGA_BLCA.tsv` | `mutations/PanCanAtlas/processed/samples/samples.TCGA-BLCA_BLCA_mc3.v0.2.8.tsv` | `gene-alterations/mutations/maf/processed/PanCanAtlas-TCGA-BLCA_BLCA_mc3.v0.2.8.tsv` |
+
