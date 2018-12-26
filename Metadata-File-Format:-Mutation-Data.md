@@ -15,9 +15,9 @@ It contains the following columns:
 - `Path to Counts DBS_78 File`: The path to the counts file corresponding to the `DBS_78` category type. Relative to the `obj` directory.
 - `Path to Extended INDEL File`: The path to the extended file corresponding to the `INDEL` mutation type. Relative to the `obj` directory.
 - `Path to Counts INDEL_Alexandrov2018_83 File`: The path to the counts file corresponding to the `INDEL_Alexandrov2018_83` category type. Relative to the `obj` directory.
-- `Path to Clinical File`: The path to the clinical data file. Relative to the `obj` directory.
-- `Path to Samples File`: The path to the sample-patient mapping file. Relative to the `obj` directory.
-- `Path to Genes File`: The path to the gene-alterations file. Relative to the `obj` directory.
+- `Path to Clinical File`: The path to the clinical data file. Relative to the `obj` directory. Can be left blank.
+- `Path to Samples File`: The path to the sample-patient mapping file. Relative to the `obj` directory. Required.
+- `Path to Genes File`: The path to the gene-alterations file. Relative to the `obj` directory. Can be left blank.
 
 Example:
 
