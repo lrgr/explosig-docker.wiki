@@ -12,3 +12,9 @@ A set of signatures from a source. For example the `COSMIC` signature group cons
 
 #### Cancer Type and Oncotree Code
 A cancer type is simply a name. Ideally this name maps to an `Oncotree Code` found in the [Oncotree tool](http://oncotree.mskcc.org/#/home?version=oncotree_2018_11_01).
+
+#### Pathways Group
+A set of pathways. For example the `DNA Damage Repair` pathways group might include the `Nucleotide Excision Repair` pathway and `Base Excision Repair` pathway (among others).
+
+#### Pathway
+A set of genes. For example the `Nucleotide Excision Repair` pathway might include the genes `ERCC2` and `POLD1`.
