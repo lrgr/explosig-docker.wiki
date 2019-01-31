@@ -15,3 +15,4 @@ The above metadata files tell iMuSE where to look in the `obj` directory for fil
 
 Any files that are specified in the metadata files but that are not found by iMuSE are assumed to be hosted in the UMIACS object store, and will be downloaded when the iMuSE server docker container starts by automatically running [this script](https://github.com/lrgr/mutation-signature-explorer-server/blob/master/app/prestart.sh). So any custom data files that are specified in the metadata files must already exist in the local `obj` directory when the container starts or else the script will erroneously attempt to download it from UMIACS and fail.
 
+It may be helpful to know that most of the file formats for metadata files and most other files used by iMuSE adopt a [narrow](https://en.wikipedia.org/wiki/Wide_and_narrow_data) format (also known as long or molten).
