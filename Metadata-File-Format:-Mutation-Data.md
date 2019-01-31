@@ -14,7 +14,7 @@ It contains the following columns:
 - `Path to Counts INDEL_Alexandrov2018_83 File`: The path to the [counts file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Mutation-Data-(Counts)) corresponding to the `INDEL_Alexandrov2018_83` category type. Relative to the `obj` directory.
 - `Path to Clinical File`: The path to the clinical data file. Relative to the `obj` directory. Can be left blank.
 - `Path to Samples File`: The path to the [sample-patient mapping file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Mutation-Data-(Samples)). Relative to the `obj` directory. Required.
-- `Path to Genes File`: The path to the gene-alterations file. Relative to the `obj` directory. Can be left blank.
+- `Path to Genes File`: The path to the [gene-alterations file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Mutation-Data-(Genes)). Relative to the `obj` directory. Can be left blank.
 
 Example:
 
