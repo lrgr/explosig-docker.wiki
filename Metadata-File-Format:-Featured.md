@@ -11,5 +11,6 @@ An example of this file is as follows:
 
 | iMuSE Export Code | Name | Description | Publication |
 |-----|-----|-----|-----|
-| a7941f1z | Figures 4 and 3a | A really great result | Smith et al., bioRxiv 2032 |
-| 650aadfx | Figures 1a, 1b, and 1d | A failed experiment | Smith et al., Nature 1801 |
+| a7941f1z | Figures 4 and 3a | A really great result | Keller et al., bioRxiv 2032 |
+| 650aadfx | Figures 1a, 1b, and 1d | A failed experiment | Keller et al., Nature 1801 |
+| ... | ... | ... | ... |
