@@ -7,6 +7,7 @@ A good place to start is on the [Concepts](./Concepts) page.
 When running iMuSE locally, you will be able to customize:
 - signatures, via the [iMuSE Signatures Metadata File](./Metadata-File-Format:-Signatures)
 - mutation data, via the [iMuSE Mutation Data Metadata File](./Metadata-File-Format:-Mutation-Data)
+- clinical variables, via the [iMuSE Clinical Variables Metadata File](./Metadata-File-Format:-Clinical-Variables)
 - pathways (as lists of genes assigned to those pathways), via the [iMuSE Pathways Metadata File](./Metadata-File-Format:-Pathways)
 - featured configurations, via the [iMuSE Featured Metadata File](./Metadata-File-Format:-Featured)
 
