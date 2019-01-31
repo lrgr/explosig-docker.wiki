@@ -9,7 +9,7 @@ It consists of the following columns:
 - `Path to Signatures SBS_96 File`: Path to the `SBS_96` signatures [data file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Signatures-(Data)). Relative to the `obj` directory.
 - `Path to Signatures DBS_78 File`: Path to the `DBS_78` signatures [data file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Signatures-(Data)). Relative to the `obj` directory.
 - `Path to Signatures INDEL_Alexandrov2018_83 File`: Path to the `INDEL_Alexandrov2018_83` signatures [data file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Signatures-(Data)). Relative to the `obj` directory.
-- `Path to Cancer Type Map File`: Path to the cancer type map file for the signature group. Relative to the `obj` directory.
+- `Path to Cancer Type Map File`: Path to the [cancer type map file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Signatures-(Cancer-Type-Map)) for the signature group. Relative to the `obj` directory.
 
 The following is an example of this file:
 
