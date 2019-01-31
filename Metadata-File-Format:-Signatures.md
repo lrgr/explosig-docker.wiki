@@ -5,7 +5,7 @@ This file must be located at `obj/meta-sigs.tsv`
 It consists of the following columns:
 - `Signature Group`: The name for the group of signatures. Required.
 - `Publication`: Text attributing the signatures to a specific publication.
-- `Path to Meta File`: Path to the signatures metadata file. Relative to `obj` directory. Required.
+- `Path to Meta File`: Path to the signatures [metadata file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Signatures-(Metadata)). Relative to `obj` directory. Required.
 - `Path to Signatures SBS_96 File`: Path to the `SBS_96` signatures [data file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Signatures-(Data)). Relative to the `obj` directory.
 - `Path to Signatures DBS_78 File`: Path to the `DBS_78` signatures [data file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Signatures-(Data)). Relative to the `obj` directory.
 - `Path to Signatures INDEL_Alexandrov2018_83 File`: Path to the `INDEL_Alexandrov2018_83` signatures [data file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Signatures-(Data)). Relative to the `obj` directory.
