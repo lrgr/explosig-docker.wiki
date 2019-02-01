@@ -1,5 +1,7 @@
 The clinical variables metadata file specifies the variables (and their values) available in the clinical data files. (It is fine if the clinical data files contain more columns than those specified in this file, those columns will just be ignored.)
 
+It must be located at `obj/meta-clinical.tsv`
+
 The clinical metadata file contains the following columns:
 
 - `Clinical Column`: The column name, which will also be the name of the clinical variable in iMuSE.
