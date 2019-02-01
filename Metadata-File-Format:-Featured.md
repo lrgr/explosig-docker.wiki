@@ -1,5 +1,7 @@
 The featured configurations metadata file contains optional export codes corresponding to "featured" reproductions of figures from mutation signature publications. If the file is empty then the table of featured configurations will not appear on the iMuSE home page.
 
+It must be located at `obj/meta-featured.tsv`
+
 This file contains the following columns:
 
 - `iMuSE Export Code`: The code in the export URL (the part of the URL following the dash)
