@@ -9,12 +9,12 @@ It contains the following columns:
 - `Project Source`: The source of the project.
 - `Project Name`: The project name. Typically named by the cancer type.
 - `Oncotree Code`: A code mapping the cancer type to an Oncotree node.
-- `Path to Counts SBS_96 File`: The path to the [counts file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Mutation-Data-(Counts)) corresponding to the `SBS_96` category type. Relative to the `obj` directory.
-- `Path to Counts DBS_78 File`: The path to the [counts file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Mutation-Data-(Counts)) corresponding to the `DBS_78` category type. Relative to the `obj` directory.
-- `Path to Counts INDEL_Alexandrov2018_83 File`: The path to the [counts file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Mutation-Data-(Counts)) corresponding to the `INDEL_Alexandrov2018_83` category type. Relative to the `obj` directory.
-- `Path to Clinical File`: The path to the clinical data file. Relative to the `obj` directory. Can be left blank.
-- `Path to Samples File`: The path to the [sample-patient mapping file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Mutation-Data-(Samples)). Relative to the `obj` directory. Required.
-- `Path to Genes File`: The path to the [gene-alterations file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Mutation-Data-(Genes)). Relative to the `obj` directory. Can be left blank.
+- `Path to Counts SBS_96 File`: The path to the [counts file](./File-Format:-Mutation-Data-(Counts)) corresponding to the `SBS_96` category type. Relative to the `obj` directory.
+- `Path to Counts DBS_78 File`: The path to the [counts file](./File-Format:-Mutation-Data-(Counts)) corresponding to the `DBS_78` category type. Relative to the `obj` directory.
+- `Path to Counts INDEL_Alexandrov2018_83 File`: The path to the [counts file](./File-Format:-Mutation-Data-(Counts)) corresponding to the `INDEL_Alexandrov2018_83` category type. Relative to the `obj` directory.
+- `Path to Clinical File`: The path to the [clinical data file](./File-Format:-Clinical-Data). Relative to the `obj` directory. Can be left blank.
+- `Path to Samples File`: The path to the [sample-patient mapping file](./File-Format:-Mutation-Data-(Samples)). Relative to the `obj` directory. Required.
+- `Path to Genes File`: The path to the [gene-alterations file](./File-Format:-Mutation-Data-(Genes)). Relative to the `obj` directory. Can be left blank.
 
 Example:
 
