@@ -4,7 +4,7 @@ It must be located at `obj/meta-pathways.tsv`
 
 The following columns are required:
 - `Pathways Group`: A name for the group of pathways included in the referenced pathways file.
-- `Path to Pathways File`: Path to the [pathways file](https://github.com/lrgr/imuse-docker/wiki/File-Format:-Pathways). Relative to the `obj` directory.
+- `Path to Pathways File`: Path to the [pathways file](./File-Format:-Pathways). Relative to the `obj` directory.
 - `Publication`: A citation for this data.
 
 An example of this file is as follows
