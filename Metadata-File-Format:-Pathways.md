@@ -1,6 +1,6 @@
 The Pathways metadata file specifies where files with lists of genes for each pathway can be found.
-This file should be located in the `obj` directory and named `meta-pathways.tsv`.
 
+It must be located at `obj/meta-pathways.tsv`
 
 The following columns are required:
 - `Pathways Group`: A name for the group of pathways included in the referenced pathways file.
