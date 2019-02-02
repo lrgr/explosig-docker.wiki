@@ -1,4 +1,4 @@
-The cancer type map file helps iMuSE to determine which signatures to select based on a selected cancer type. This file is specific to a "signature group", so the signatures referenced within must all be found in the group.
+The cancer type map file helps to determine which signatures to select based on a selected cancer type. This file is specific to a "signature group", so the signatures referenced within must all be found in the group.
 
 The cancer type map file contains the following columns:
 - `Signature`: The name of a signature.
