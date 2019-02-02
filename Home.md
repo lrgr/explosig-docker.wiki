@@ -10,6 +10,7 @@ When running iMuSE locally, you will be able to customize:
 - **clinical variables**, via the [iMuSE Clinical Variables Metadata File](./Metadata-File-Format:-Clinical-Variables)
 - **pathways**, via the [iMuSE Pathways Metadata File](./Metadata-File-Format:-Pathways)
 - **featured configurations**, via the [iMuSE Featured Metadata File](./Metadata-File-Format:-Featured)
+- **trinucleotide counts**, via the [iMuSE Trinucleotide Counts Metadata File](./Metadata-File-Format:-Trinucleotide-Counts)
 
 The above metadata files tell iMuSE where to look in the `obj` directory for files. The wiki pages starting with "File Format:" in the sidebar to the right specify the file formats to which the above metadata files point.
 
