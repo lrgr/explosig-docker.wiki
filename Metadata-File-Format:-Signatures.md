@@ -1,4 +1,4 @@
-The iMuSE signatures metadata file specifies the signature groups and where to find the signatures files. Each row corresponds to a signature group.
+The signatures metadata file specifies the signature groups and where to find the signatures files. Each row corresponds to a signature group.
 
 This file must be located at `obj/meta-sigs.tsv`
 
