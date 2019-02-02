@@ -5,7 +5,7 @@ This file should be located at `obj/meta-tricounts.tsv`
 It should contain the following columns:
 
 - `Method`: The (unique) name of the sequencing method (e.g. `Genome`, `Exome`, etc...)
-- `Path to Trinucleotide Counts File`: The path to the trinucleotide counts file for the particular method. Relative to `obj` directory.
+- `Path to Trinucleotide Counts File`: The path to the [trinucleotide counts file](./File-Format:-Trinucleotide-Counts) for the particular method. Relative to `obj` directory.
 
 An example file looks as follows:
 
