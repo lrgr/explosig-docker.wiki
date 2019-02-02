@@ -1,4 +1,4 @@
-Welcome to the mutation-signature-explorer-docker wiki!
+Welcome to the explosig-docker wiki!
 
 This wiki contains information about running ExploSig locally.
 
