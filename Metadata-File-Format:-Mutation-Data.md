@@ -1,4 +1,4 @@
-The iMuSE mutation data metadata file specifies where to find the mutation data files corresponding to each mutation data project.
+The mutation data metadata file specifies where to find the mutation data files corresponding to each mutation data project.
 
 It must be located at `obj/meta-data.tsv`
 
