@@ -1,6 +1,6 @@
 To password protect ExploSig:
 
-1. Use the `argon2_cffi` Python package to generate a hash of the desired password:
+1. Use the [`argon2_cffi`](https://github.com/hynek/argon2_cffi) Python package to generate a hash of the desired password:
     ```
     $ pip install argon2-cffi==19.1.0
     $ python 
